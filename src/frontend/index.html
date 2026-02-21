@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fraud Detection Dashboard</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; }
+    .alert { color: red; font-weight: bold; }
+    #metrics, #recent { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Fraud Detection Dashboard</h1>
+  <div id="alert"></div>
+  <div id="metrics"></div>
+  <div id="recent"></div>
+
+  <script>
+    const alertEl = document.getElementById('alert');
+    const metricsEl = document.getElementById('metrics');
+    const recentEl = document.getElementById('recent');
+
+    async function refresh() {
+      try {
+        const m = await fetch('/metrics').then(r => r.json());
+        metricsEl.innerHTML = `<pre>${JSON.stringify(m.metrics, null, 2)}</pre>`;
+
+        const r = await fetch('/metrics/recent?limit=5').then(r => r.json());
+        recentEl.innerHTML = '<h3>Recent predictions</h3>' +
+          '<pre>' + JSON.stringify(r.recent_predictions, null, 2) + '</pre>';
+
+        const d = await fetch('/drift/check').then(r => r.json());
+        if (d.drift_detection && d.drift_detection.status === 'drift_detected') {
+          alertEl.innerHTML = '<div class="alert">⚠️ Drift detected! Check retraining.</div>';
+        } else {
+          alertEl.innerHTML = '';
+        }
+      } catch (err) {
+        console.error(err);
+      }
+    }
+
+    setInterval(refresh, 5000);
+    refresh();
+  </script>
+</body>
+</html>

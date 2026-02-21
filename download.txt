@@ -1,0 +1,138 @@
+7.4s 1 <class 'pandas.core.frame.DataFrame'>
+7.4s 2 RangeIndex: 2512 entries, 0 to 2511
+7.4s 3 Data columns (total 16 columns):
+7.4s 4 #   Column                   Non-Null Count  Dtype
+7.4s 5 ---  ------                   --------------  -----
+7.4s 6 0   TransactionID            2512 non-null   object
+7.4s 7 1   AccountID                2512 non-null   object
+7.4s 8 2   TransactionAmount        2512 non-null   float64
+7.4s 9 3   TransactionDate          2512 non-null   object
+7.4s 10 4   TransactionType          2512 non-null   object
+7.4s 11 5   Location                 2512 non-null   object
+7.4s 12 6   DeviceID                 2512 non-null   object
+7.4s 13 7   IP Address               2512 non-null   object
+7.4s 14 8   MerchantID               2512 non-null   object
+7.4s 15 9   Channel                  2512 non-null   object
+7.4s 16 10  CustomerAge              2512 non-null   int64
+7.4s 17 11  CustomerOccupation       2512 non-null   object
+7.4s 18 12  TransactionDuration      2512 non-null   int64
+7.4s 19 13  LoginAttempts            2512 non-null   int64
+7.4s 20 14  AccountBalance           2512 non-null   float64
+7.4s 21 15  PreviousTransactionDate  2512 non-null   object
+7.4s 22 dtypes: float64(2), int64(3), object(11)
+7.4s 23 memory usage: 314.1+ KB
+13.0s 24 Collecting summarytools
+13.0s 25 Downloading summarytools-0.3.0-py3-none-any.whl.metadata (3.5 kB)
+13.0s 26 Requirement already satisfied: pandas>=1.4.0 in /opt/conda/lib/python3.10/site-packages (from summarytools) (2.2.3)
+13.0s 27 Requirement already satisfied: ipython>=7.20.0 in /opt/conda/lib/python3.10/site-packages (from summarytools) (8.21.0)
+13.0s 28 Requirement already satisfied: numpy>=1.18.5 in /opt/conda/lib/python3.10/site-packages (from summarytools) (1.26.4)
+13.0s 29 Requirement already satisfied: matplotlib>=3.3.0 in /opt/conda/lib/python3.10/site-packages (from summarytools) (3.7.5)
+13.2s 30 Requirement already satisfied: decorator in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (5.1.1)
+13.2s 31 Requirement already satisfied: jedi>=0.16 in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (0.19.1)
+13.2s 32 Requirement already satisfied: matplotlib-inline in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (0.1.7)
+13.2s 33 Requirement already satisfied: prompt-toolkit<3.1.0,>=3.0.41 in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (3.0.47)
+13.2s 34 Requirement already satisfied: pygments>=2.4.0 in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (2.18.0)
+13.2s 35 Requirement already satisfied: stack-data in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (0.6.2)
+13.2s 36 Requirement already satisfied: traitlets>=5 in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (5.14.3)
+13.2s 37 Requirement already satisfied: exceptiongroup in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (1.2.0)
+13.2s 38 Requirement already satisfied: pexpect>4.3 in /opt/conda/lib/python3.10/site-packages (from ipython>=7.20.0->summarytools) (4.9.0)
+13.2s 39 Requirement already satisfied: contourpy>=1.0.1 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (1.2.1)
+13.2s 40 Requirement already satisfied: cycler>=0.10 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (0.12.1)
+13.2s 41 Requirement already satisfied: fonttools>=4.22.0 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (4.53.0)
+13.2s 42 Requirement already satisfied: kiwisolver>=1.0.1 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (1.4.5)
+13.2s 43 Requirement already satisfied: packaging>=20.0 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (21.3)
+13.2s 44 Requirement already satisfied: pillow>=6.2.0 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (10.3.0)
+13.2s 45 Requirement already satisfied: pyparsing>=2.3.1 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (3.1.2)
+13.2s 46 Requirement already satisfied: python-dateutil>=2.7 in /opt/conda/lib/python3.10/site-packages (from matplotlib>=3.3.0->summarytools) (2.9.0.post0)
+13.3s 47 Requirement already satisfied: pytz>=2020.1 in /opt/conda/lib/python3.10/site-packages (from pandas>=1.4.0->summarytools) (2024.1)
+13.3s 48 Requirement already satisfied: tzdata>=2022.7 in /opt/conda/lib/python3.10/site-packages (from pandas>=1.4.0->summarytools) (2024.1)
+13.5s 49 Requirement already satisfied: parso<0.9.0,>=0.8.3 in /opt/conda/lib/python3.10/site-packages (from jedi>=0.16->ipython>=7.20.0->summarytools) (0.8.4)
+13.5s 50 Requirement already satisfied: ptyprocess>=0.5 in /opt/conda/lib/python3.10/site-packages (from pexpect>4.3->ipython>=7.20.0->summarytools) (0.7.0)
+13.6s 51 Requirement already satisfied: wcwidth in /opt/conda/lib/python3.10/site-packages (from prompt-toolkit<3.1.0,>=3.0.41->ipython>=7.20.0->summarytools) (0.2.13)
+13.6s 52 Requirement already satisfied: six>=1.5 in /opt/conda/lib/python3.10/site-packages (from python-dateutil>=2.7->matplotlib>=3.3.0->summarytools) (1.16.0)
+13.7s 53 Requirement already satisfied: executing>=1.2.0 in /opt/conda/lib/python3.10/site-packages (from stack-data->ipython>=7.20.0->summarytools) (2.0.1)
+13.7s 54 Requirement already satisfied: asttokens>=2.1.0 in /opt/conda/lib/python3.10/site-packages (from stack-data->ipython>=7.20.0->summarytools) (2.4.1)
+13.7s 55 Requirement already satisfied: pure-eval in /opt/conda/lib/python3.10/site-packages (from stack-data->ipython>=7.20.0->summarytools) (0.2.2)
+13.8s 56 Downloading summarytools-0.3.0-py3-none-any.whl (12 kB)
+25.4s 57 Installing collected packages: summarytools
+25.6s 58 Successfully installed summarytools-0.3.0
+26.4s 59 Note: you may need to restart the kernel to use updated packages.
+76.2s 60 TransactionDay
+76.2s 61 2023-01-02    19
+76.2s 62 2023-01-03     9
+76.2s 63 2023-01-04     4
+76.2s 64 2023-01-05     8
+76.2s 65 2023-01-06     7
+76.2s 66 ..
+76.2s 67 2023-12-26     5
+76.2s 68 2023-12-27     4
+76.2s 69 2023-12-28     7
+76.2s 70 2023-12-29     9
+76.2s 71 2024-01-01    13
+76.2s 72 Length: 261, dtype: int64
+77.4s 73 0         Tuesday
+77.4s 74 1         Tuesday
+77.4s 75 2          Monday
+77.4s 76 3          Friday
+77.4s 77 4          Monday
+77.4s 78 ...
+77.4s 79 2507    Wednesday
+77.4s 80 2508    Wednesday
+77.4s 81 2509       Monday
+77.4s 82 2510       Friday
+77.4s 83 2511      Tuesday
+77.4s 84 Name: DayOfWeek, Length: 2512, dtype: object
+147.0s 85 Number of potential frauds detected: 126
+161.6s 86 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+162.8s 87 [NbConvertApp] Writing 11301044 bytes to __notebook__.ipynb
+164.8s 88 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+166.9s 89 [NbConvertApp] Support files will be in __results___files/
+166.9s 90 [NbConvertApp] Making directory __results___files
+166.9s 91 [NbConvertApp] Making directory __results___files
+166.9s 92 [NbConvertApp] Making directory __results___files
+166.9s 93 [NbConvertApp] Making directory __results___files
+166.9s 94 [NbConvertApp] Making directory __results___files
+166.9s 95 [NbConvertApp] Making directory __results___files
+166.9s 96 [NbConvertApp] Making directory __results___files
+166.9s 97 [NbConvertApp] Making directory __results___files
+166.9s 98 [NbConvertApp] Making directory __results___files
+166.9s 99 [NbConvertApp] Making directory __results___files
+166.9s 100 [NbConvertApp] Making directory __results___files
+166.9s 101 [NbConvertApp] Making directory __results___files
+166.9s 102 [NbConvertApp] Making directory __results___files
+166.9s 103 [NbConvertApp] Making directory __results___files
+166.9s 104 [NbConvertApp] Making directory __results___files
+166.9s 105 [NbConvertApp] Making directory __results___files
+166.9s 106 [NbConvertApp] Making directory __results___files
+166.9s 107 [NbConvertApp] Making directory __results___files
+166.9s 108 [NbConvertApp] Making directory __results___files
+166.9s 109 [NbConvertApp] Making directory __results___files
+166.9s 110 [NbConvertApp] Making directory __results___files
+166.9s 111 [NbConvertApp] Making directory __results___files
+166.9s 112 [NbConvertApp] Making directory __results___files
+166.9s 113 [NbConvertApp] Making directory __results___files
+166.9s 114 [NbConvertApp] Making directory __results___files
+166.9s 115 [NbConvertApp] Making directory __results___files
+166.9s 116 [NbConvertApp] Making directory __results___files
+166.9s 117 [NbConvertApp] Making directory __results___files
+166.9s 118 [NbConvertApp] Making directory __results___files
+166.9s 119 [NbConvertApp] Making directory __results___files
+166.9s 120 [NbConvertApp] Making directory __results___files
+166.9s 121 [NbConvertApp] Making directory __results___files
+166.9s 122 [NbConvertApp] Making directory __results___files
+166.9s 123 [NbConvertApp] Making directory __results___files
+166.9s 124 [NbConvertApp] Making directory __results___files
+166.9s 125 [NbConvertApp] Making directory __results___files
+166.9s 126 [NbConvertApp] Making directory __results___files
+166.9s 127 [NbConvertApp] Making directory __results___files
+166.9s 128 [NbConvertApp] Making directory __results___files
+166.9s 129 [NbConvertApp] Making directory __results___files
+166.9s 130 [NbConvertApp] Making directory __results___files
+166.9s 131 [NbConvertApp] Making directory __results___files
+166.9s 132 [NbConvertApp] Making directory __results___files
+166.9s 133 [NbConvertApp] Making directory __results___files
+166.9s 134 [NbConvertApp] Making directory __results___files
+166.9s 135 [NbConvertApp] Making directory __results___files
+166.9s 136 [NbConvertApp] Making directory __results___files
+166.9s 137 [NbConvertApp] Making directory __results___files
+166.9s 138 [NbConvertApp] Writing 3581452 bytes to __results__.html

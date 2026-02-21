@@ -1,0 +1,18 @@
+# ignore divyam.txt containing Marathi explanation
+divyam.txt
+
+# python environment
+venv/
+__pycache__/
+*.py[cod]
+
+# logs and metrics
+logs/
+metrics/
+
+# models and data
+models/
+data/
+
+# mssql and other
+*.sqlite3
